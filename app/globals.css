@@ -1,0 +1,15 @@
+:root { --utama: #9d3c5a; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff8f6; color: #2b1d20; }
+main { max-width: 900px; margin: auto; padding: 24px 16px; }
+h1 { color: var(--utama); margin: 4px 0; }
+h2 { font-size: 1.1rem; margin-top: 0; }
+.grid { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: start; margin-top: 24px; }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+.kartu { background: #fff; border: 1px solid #ecd9dd; border-radius: 10px; padding: 16px; }
+label { display: block; margin-bottom: 12px; font-size: .9rem; }
+input, textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; font: inherit; border: 1px solid #ccb; border-radius: 6px; }
+button { width: 100%; padding: 10px; background: var(--utama); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+.produk { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.produk p { margin: 4px 0 0; font-size: .9rem; color: #6b5a5e; }
+footer { margin-top: 32px; border-top: 1px solid #ecd9dd; padding-top: 12px; font-size: .85rem; }
