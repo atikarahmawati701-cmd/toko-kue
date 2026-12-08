@@ -1,15 +1,38 @@
-:root { --utama: #9d3c5a; }
+:root { --utama: #b83b6a; --gelap: #4a1f30; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; background: #fff8f6; color: #2b1d20; }
-main { max-width: 900px; margin: auto; padding: 24px 16px; }
-h1 { color: var(--utama); margin: 4px 0; }
-h2 { font-size: 1.1rem; margin-top: 0; }
-.grid { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: start; margin-top: 24px; }
-@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
-.kartu { background: #fff; border: 1px solid #ecd9dd; border-radius: 10px; padding: 16px; }
-label { display: block; margin-bottom: 12px; font-size: .9rem; }
-input, textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; font: inherit; border: 1px solid #ccb; border-radius: 6px; }
-button { width: 100%; padding: 10px; background: var(--utama); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
-.produk { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
-.produk p { margin: 4px 0 0; font-size: .9rem; color: #6b5a5e; }
-footer { margin-top: 32px; border-top: 1px solid #ecd9dd; padding-top: 12px; font-size: .85rem; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff7f4; color: #2b1d20; }
+nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 14px 24px; background: #fff; color: var(--gelap); box-shadow: 0 1px 8px #0001; position: sticky; top: 0; z-index: 1; }
+nav a { margin-left: 16px; color: var(--utama); text-decoration: none; }
+header { text-align: center; padding: 72px 16px; background: linear-gradient(135deg, #ffd9e3, #ffe9c9); }
+h1 { font-family: Georgia, serif; font-size: clamp(2rem, 6vw, 3.4rem); color: var(--gelap); margin: 0; }
+.tombol, button { display: inline-block; background: var(--utama); color: #fff; border: 0; border-radius: 999px; padding: 11px 24px; cursor: pointer; text-decoration: none; font: inherit; }
+main { max-width: 960px; margin: auto; padding: 32px 16px; }
+section { scroll-margin-top: 70px; }
+h2 span { font-size: .85rem; font-weight: 400; color: var(--utama); margin-left: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.kartu { background: #fff; border-radius: 18px; padding: 16px; box-shadow: 0 4px 18px #4a1f3014; transition: transform .2s; overflow-wrap: anywhere; }
+.kartu:hover { transform: translateY(-4px); }
+.gambar { font-size: 4rem; text-align: center; background: #fff0e6; border-radius: 12px; padding: 14px; }
+.kartu h3 { margin: 12px 0 4px; }
+.kartu p { margin: 0 0 10px; color: #6b5a5e; }
+.kartu > b { color: var(--utama); font-size: 1.15rem; }
+.panel { max-width: 420px; margin: 48px auto 0; background: #fff; border-radius: 18px; padding: 24px; box-shadow: 0 4px 18px #4a1f3014; }
+label { display: block; margin-bottom: 12px; }
+input, textarea { display: block; width: 100%; margin-top: 4px; padding: 10px; font: inherit; border: 1px solid #dcc; border-radius: 10px; }
+button { margin-top: 4px; width: 100%; }
+.hapus { background: #fff; color: var(--utama); border: 1px solid var(--utama); margin-top: 10px; padding: 7px; }
+.galat { color: #b00020; }
+footer { text-align: center; padding: 24px 16px; background: var(--gelap); color: #fff; font-size: .9rem; }
+
+.hiasan { font-size: 2.6rem; margin-bottom: 14px; }
+.label { display: inline-block; background: #fff; color: var(--utama); border-radius: 999px; padding: 5px 14px; font-size: .85rem; margin-bottom: 12px; }
+.unggul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: -60px 0 36px; }
+.unggul li { background: #fff; border-radius: 16px; padding: 16px; text-align: center; box-shadow: 0 6px 20px #4a1f301a; color: #6b5a5e; }
+.unggul b { display: block; color: var(--gelap); margin-bottom: 4px; }
+.cari { display: flex; gap: 8px; margin-bottom: 20px; }
+.cari input { margin: 0; flex: 1; min-width: 0; border-radius: 999px; padding: 10px 18px; }
+.cari button { width: auto; margin: 0; }
+.kartu { display: flex; flex-direction: column; border: 1px solid #f6e1e6; }
+.kartu p { flex: 1; }
+.gambar { background: linear-gradient(135deg, #ffe3ea, #fff0d9); padding: 24px; }
